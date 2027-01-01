@@ -3,6 +3,9 @@
 
 A tracker for managing students progress with global and per-student notes, email sending, and an AI assistant that can do most of the work for you.
 
+
+https://github.com/user-attachments/assets/70037980-e0c7-4c80-b9a0-7acfda9e0252
+
 ## Features
 - **The assistant asks first.** It can look things up freely, but it can't add, change, delete or email anything until you approve that exact action. Approve actions one by one or all together.
 - **Students:** add, edit, search and delete. Select several to email them, add notes to them or delete them together.
