@@ -1,0 +1,9 @@
+# Private data: model keys, the email password, students and chats
+database/
+*.db
+.env
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
